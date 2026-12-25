@@ -1,4 +1,5 @@
-
+## 🚀 Interests:
+AIoT | Edge AI | Machine Learning on Edge Devices | Computer Vision | Embedded AI
 ## 🌐 Socials:
 [![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/https://github.com/Quang2160) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/nguyen.quang.478024?locale=vi_VN) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/%C4%91%E1%BB%A9c-quang-nguy%E1%BB%85n-6a174335b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nguyenducquang20012006@gmail.com) 
 
